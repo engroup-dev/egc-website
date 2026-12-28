@@ -284,7 +284,8 @@
             "Project data: your projects' names and status, and the balances, deposits, expenses and statements the company publishes to you.",
             "Payment data: payment requests, their amounts, due dates and status.",
             "What you send: receipt photos, PDF files, amounts and notes.",
-            "Technical data: sign-in and request times, IP address, device type and operating system, used to run and protect the service."
+            "Technical data: sign-in and request times, IP address, device type and operating system, used to run and protect the service.",
+            "Update data: a random number that identifies the copy of the app installed on your phone, and reports of updates that failed to start. These go to Expo when the app checks for updates and are not linked to your name or account."
           ]
         ]
       },
