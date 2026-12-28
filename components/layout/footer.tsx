@@ -99,6 +99,12 @@ export function Footer() {
         <div className="pt-8 border-t border-primary-foreground/20">
           <div className="flex flex-col md:flex-row justify-between items-center gap-4 text-sm text-primary-foreground/60">
             <p>{t("bottom", { year: currentYear })}</p>
+            <Link
+              href="/privacy"
+              className="hover:text-primary-foreground transition-colors"
+            >
+              {t("links.privacy")}
+            </Link>
           </div>
         </div>
       </div>
