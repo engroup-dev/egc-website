@@ -209,7 +209,8 @@
       "projects": "Projects",
       "gallery": "Gallery",
       "contact": "Contact",
-      "apps": "EGC Applications"
+      "apps": "EGC Applications",
+      "privacy": "Privacy Policy"
     },
     "services": {
       "title": "Services",
@@ -268,5 +269,90 @@
     "goToSlide": "Go to slide {number}",
     "closeLightbox": "Close lightbox",
     "imageOf": "{current} of {total}"
+  },
+  "privacy": {
+    "title": "Privacy Policy",
+    "updated": "Last updated: 28 December 2026",
+    "intro": "This policy explains what data Engineering Group Company (EGC) collects from people who use its clients' app, EGC Client, and how we use and protect it.",
+    "sections": [
+      {
+        "title": "Data we collect",
+        "body": [
+          "The company creates your account; you cannot sign up in the app. We hold:",
+          [
+            "Account data: your name, phone number and, if you gave one, email address. Your password is stored only in a scrambled form that cannot be read.",
+            "Project data: your projects' names and status, and the balances, deposits, expenses and statements the company publishes to you.",
+            "Payment data: payment requests, their amounts, due dates and status.",
+            "What you send: receipt photos, PDF files, amounts and notes.",
+            "Technical data: sign-in and request times, IP address, device type and operating system, used to run and protect the service.",
+            "Update data: a random number that identifies the copy of the app installed on your phone, and reports of updates that failed to start. These go to Expo when the app checks for updates and are not linked to your name or account."
+          ]
+        ]
+      },
+      {
+        "title": "Camera and photos",
+        "body": [
+          "The app uses the camera only when you choose to photograph a receipt, and we receive only the photos and files you pick and send. The app does not ask for your location, contacts or microphone."
+        ]
+      },
+      {
+        "title": "How we use your data",
+        "body": [
+          [
+            "To show you your projects' finances and statements.",
+            "To send payment requests, and to receive and review your receipts.",
+            "To notify you in the app about your projects and payments.",
+            "To protect accounts, fix faults and answer your questions."
+          ],
+          "We do not sell your data or use it for advertising. The app contains no ads or tracking tools."
+        ]
+      },
+      {
+        "title": "Who can see it",
+        "body": [
+          "Authorised EGC staff see your data as their work requires, such as the finance department. We use service providers to run the app:",
+          [
+            "Supabase: database, sign-in and file storage.",
+            "The hosting provider of the company's servers.",
+            "Expo: delivering app updates to your phone."
+          ],
+          "We may disclose data where the law requires it."
+        ]
+      },
+      {
+        "title": "Where it is kept and how it is protected",
+        "body": [
+          "Data is stored on servers in the European Union, outside Libya. It travels between your phone and our servers over an encrypted connection. Your receipts and statements are kept in private files that open only through temporary links."
+        ]
+      },
+      {
+        "title": "How long we keep it",
+        "body": [
+          "We keep your account data for as long as you have an account. We keep project, payment and receipt records after that for as long as accounting and legal purposes require."
+        ]
+      },
+      {
+        "title": "Your rights and account deletion",
+        "body": [
+          "You can ask to see or correct your data, or to have your account deleted, by contacting us at the address below. When an account is deleted we remove its access and its account data, and keep only the financial records we are required to keep."
+        ]
+      },
+      {
+        "title": "Children",
+        "body": [
+          "The app is for the company's clients and is not intended for children."
+        ]
+      },
+      {
+        "title": "Changes to this policy",
+        "body": [
+          "If we change this policy, we publish the new version on this page and update its date."
+        ]
+      }
+    ],
+    "contact": {
+      "title": "Contact us",
+      "text": "For any privacy question, or to ask for your account to be deleted: Engineering Group Company, Benghazi, Libya."
+    }
   }
 }
